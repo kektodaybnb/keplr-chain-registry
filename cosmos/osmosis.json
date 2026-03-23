@@ -251,7 +251,14 @@
       "coinMinimalDenom": "factory/osmo1x7s7a2erqspkm6e79n7yh7fw3yh7xx4lt54mxg/uquark",
       "coinDecimals": 6,
       "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/osmosis/factory/osmo1x7s7a2erqspkm6e79n7yh7fw3yh7xx4lt54mxg/uquark.png"
-    }    
+    },
+    {
+  "coinDenom": "NINEDOLLERS",
+  "coinMinimalDenom": "factory/osmo1q77cw0mmlluxu0wr29fcdd0tdnh78gzhkvhe4n6ulal9qvrtu43qtd0nh8/ninedollers",
+  "coinDecimals": 6,
+  "coinImageUrl": "https://i.imgur.com/Vt71mEJ.png"
+}
+
   ],
   "feeCurrencies": [
     {
